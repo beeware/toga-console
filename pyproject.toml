@@ -73,7 +73,7 @@ towncrier = [
 ]
 
 tox = [
-    "tox-uv == 1.37.0",
+    "tox-uv == 1.37.10",
 ]
 
 test = [
